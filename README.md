@@ -4,7 +4,7 @@
 [![Python](https://img.shields.io/pypi/pyversions/bulwark-agent-security.svg)](https://pypi.org/project/bulwark-agent-security/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![CI](https://github.com/bulwark-security/bulwark/actions/workflows/tests.yml/badge.svg)](https://github.com/bulwark-security/bulwark/actions/workflows/tests.yml)
-[![Coverage](https://img.shields.io/badge/coverage-90%25-brightgreen.svg)](https://github.com/bulwark-security/bulwark)
+[![Coverage](https://img.shields.io/badge/coverage-90%25%20gate%20in%20CI-brightgreen.svg)](https://github.com/anilatambharii/bulwark/blob/main/.github/workflows/tests.yml)
 [![Type Checked](https://img.shields.io/badge/typed-mypy_strict-2A6DB2.svg)](https://mypy-lang.org/)
 
 > **The defensive barrier for AI agents.** Vendor-neutral, MCP-native, with audit
